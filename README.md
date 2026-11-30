@@ -1,4 +1,4 @@
-# codealpha_tasksCodeAlpha Robotics &amp; Automation Internship Tasks
+# codealpha_tasksCodealpha Robotics &amp; Automation Internship Tasks
 CodeAlpha Robotics & Automation Internship Tasks
 
 Student Name: Shorouk Fetoh
